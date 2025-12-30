@@ -1,0 +1,62 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+body {
+  background-color: #f6f3ef;
+  padding: 20px;
+  color: #333;
+}
+
+.privacy-policy {
+  max-width: 800px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.privacy-policy h2 {
+  text-align: center;
+  color: #6f4e37;
+  margin-bottom: 10px;
+}
+
+.privacy-policy h3 {
+  text-align: center;
+  color: #888;
+  margin-bottom: 25px;
+}
+
+.privacy-policy h4 {
+  color: #6f4e37;
+  margin-top: 20px;
+  margin-bottom: 8px;
+}
+.privacy-policy p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+  font-size: 15px;
+}
+.privacy-policy span {
+  font-weight: 600;
+  color: #6f4e37;
+}
+
+.privacy-policy ul {
+  margin-left: 20px;
+  margin-bottom: 15px;
+}
+
+.privacy-policy li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+  .privacy-policy {
+    padding: 20px;
+  }
+}
